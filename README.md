@@ -1,6 +1,6 @@
 # Kons-Phoenix
 
-Development on Kons Phoenix will begin once Kons K1 reaches a stable release. See You Soon!
+Rozwój systemu zacznie się wraz z osiągnięciem przez Kons K1 stabilnego wydania. Do zobaczenia wkrótce!
 
 | Wersja Systemu  | Status Wsparcia         | Aktualizacje Bezpieczeństwa   |
 | ------          | ----------------------- | ----------------------------- |
