@@ -1,2 +1,3 @@
 # Kons-Phoenix
-A 32-Bit operating system based on the Linux Kernel. With a common, Kons DNA, it ensures that old Personal Computers have a place to settle.
+
+Development on Kons Phoenix will begin once Kons K1 reaches a stable release. See You Soon!
